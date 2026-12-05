@@ -165,7 +165,7 @@ export class LoginCompanion extends HTMLElement {
     this._celebrationFX = new THREE.Group();
     this._scene.add(this._celebrationFX);
     const confettiGeometry = new THREE.BoxGeometry(.055, .11, .018);
-    const confettiMaterials = ['#2F99A4', '#FF4D00', '#b0d6d8', '#ffffff'].map(color => new THREE.MeshToonMaterial({ color, gradientMap: celRamp, toneMapped: false, emissive: new THREE.Color(color).multiplyScalar(.065) }));
+    const confettiMaterials = ['#2563EB', '#15171C', '#60A5FA', '#ffffff'].map(color => new THREE.MeshToonMaterial({ color, gradientMap: celRamp, toneMapped: false, emissive: new THREE.Color(color).multiplyScalar(.065) }));
     this._confettiMaterials = confettiMaterials;
     confettiMaterials.forEach(mat => { mat.transparent = true; mat.depthWrite = false; });
     this._confetti = Array.from({ length: 36 }, (_, i) => {

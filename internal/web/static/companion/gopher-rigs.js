@@ -559,7 +559,7 @@ export function animateGopher(avatar, { blend, t, blink, happy, thinking, wave, 
 export function gopherFallback(character) {
   const wizard = character === 'wizard';
   return `<svg class="fallback" viewBox="${wizard ? '0 -45 400 485' : '0 0 400 440'}" role="img" aria-label="${wizard ? 'Furry wizard gopher with a backward-bent hat and crooked staff' : 'Turquoise keyholder gopher with silver keys'}">
-    <ellipse cx="200" cy="394" rx="112" ry="13" fill="#2f99a4" opacity=".12"/>
+    <ellipse cx="200" cy="394" rx="112" ry="13" fill="#2563EB" opacity=".12"/>
     ${wizard ? '<path d="M105 362Q70 226 120 204H275Q321 279 290 365Z" fill="#392d2a"/><ellipse cx="200" cy="294" rx="79" ry="92" fill="#526c70"/><path d="M62 388L72 271L68 210L78 103M78 112Q47 87 62 47M78 112Q105 84 94 44" fill="none" stroke="#67422a" stroke-width="9" stroke-linecap="round"/><path d="M79 31L92 73L78 101L65 73Z" fill="#829c91" stroke="#302735" stroke-width="2"/><path d="M79 31L78 101L65 73Z" fill="#b9d4c9"/><path d="M70 243L78 245M69 252L77 254M68 261L76 263" stroke="#34241d" stroke-width="4"/>' : ''}
     ${wizard ? '<ellipse cx="200" cy="175" rx="121" ry="113" fill="#dfc297"/>' : '<path d="M200 95C295 95 314 123 322 211C332 326 334 381 258 384H142C66 381 68 326 78 211C86 123 105 95 200 95Z" fill="#73c4d0" stroke="#302735" stroke-width="3"/>'}
     ${wizard ? '<path d="M83 209L64 258L104 246L95 284L149 269L176 297L213 278L245 292L269 262L304 267L290 228" fill="#c5a078"/>' : '<path d="M200 174C282 174 302 229 306 296C310 361 282 379 244 379H156C118 379 90 361 94 296C98 229 118 174 200 174Z" fill="#b2e8f1"/><circle cx="117" cy="109" r="26" fill="#69b6c4"/><circle cx="283" cy="109" r="26" fill="#69b6c4"/><path d="M99 166H302" stroke="#372334" stroke-width="30"/>'}
